@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Responsive Blog</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      body {
+        font-family: Arial;
+        margin: 0;
+      }
+
+      header {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 15px;
+      }
+
+      nav {
+        background-color: #555;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        margin: 10px;
+        text-decoration: none;
+      }
+
+      .container {
+        display: flex;
+        padding: 10px;
+      }
+
+      main {
+        flex: 3;
+        padding: 10px;
+      }
+
+      article {
+        background-color: #f4f4f4;
+        margin-bottom: 10px;
+        padding: 10px;
+      }
+
+      aside {
+        flex: 1;
+        background-color: #ddd;
+        padding: 10px;
+      }
+
+      footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>My Blog</h1>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Posts</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+      <main>
+        <article>
+          <h2>Blog Post 1</h2>
+          <p>This is my first blog post.</p>
+        </article>
+
+        <article>
+          <h2>Blog Post 2</h2>
+          <p>This is my second blog post.</p>
+        </article>
+      </main>
+
+      <aside>
+        <h3>Sidebar</h3>
+        <p>Recent Posts</p>
+        <ul>
+          <li>Post 1</li>
+          <li>Post 2</li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2026 My Blog</p>
+    </footer>
+  </body>
+</html>
